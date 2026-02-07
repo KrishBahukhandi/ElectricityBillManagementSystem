@@ -1,0 +1,24 @@
+# Compiled class files
+bin/
+*.class
+
+# Data files (user-generated data)
+data/
+
+# macOS
+.DS_Store
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
